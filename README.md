@@ -1,0 +1,3 @@
+TIM1:  PSC 1   ARR 999
+TIM2:  PSC 1   ARR 19999
+占空比=CCR/（ARR+1）
